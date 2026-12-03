@@ -78,5 +78,8 @@ class Main {
         Sort.display(nums);
         Sort.bubble(nums);
         Sort.display(nums);
+        String[] a = new String[]{"Aneksdma", "NDJNsjd", "PnejwIHD", "XNSN","Bdsbcs","QWW", "CJKSJ"};
+        Sort.bubble(a);
+        Sort.display(a);
     }
 }
